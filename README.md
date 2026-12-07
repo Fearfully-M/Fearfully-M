@@ -32,3 +32,5 @@ Logs CPU, memory, and disk usage, and alerts only on sustained CPU spikes to cut
 I'm looking for junior cloud support, cloud operations, or IT support roles.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/mikeystevens/)
+
+**Fun fact:** My first project in CS50X was a game starring an evil Santa (where the profile pic originated from) [Play it here](https://scratch.mit.edu/projects/780941806)
