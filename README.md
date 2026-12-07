@@ -33,5 +33,5 @@ I'm looking for junior cloud support, cloud operations, or IT support roles.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/mikeystevens/)
 
-**Fun fact:** My first project in CS50X was a game starring a jaded Santa who questions the meaning of Christmas, turns on his closest friends, and gives in to his evil side. Why has Santa done this? Perhaps it's just a dream?
+**Fun fact:** My first project in CS50X was a game starring a jaded Santa who questions the meaning of Christmas, turns on his closest friends, and gives in to his evil side. Why has Santa done this? Perhaps it's just a dream? (The profile pic is homage of this first project)
 ['The Legacy of Santa' Play it here](https://scratch.mit.edu/projects/780941806)
